@@ -1,0 +1,11 @@
+# Raw capture output: the filled copy lives in RUNBOOK.md
+capture/
+
+# Local noise
+*.log
+*.pyc
+__pycache__/
+.venv/
+.env
+*.swp
+.DS_Store
