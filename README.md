@@ -4,12 +4,12 @@ Ubuntu administration, documented from a real machine.
 
 This is the runbook I keep for Linux hosts: a baseline script that takes a
 fresh Ubuntu install to a known state, and the fifteen admin tasks I use most,
-each with the exact command, the real output from this host, and what I check
-when that output is wrong.
+each with the exact command, a block for the output this host printed, and what
+I check when that output is wrong.
 
-It is not a tutorial. Every command in [RUNBOOK.md](RUNBOOK.md) was run on the
-machine described under [Environment](#environment), and the output there is
-what the machine actually printed.
+It is not a tutorial. The commands are the ones I actually run. The output
+blocks are written by `capture.sh` from what the host printed, never typed by
+hand, and until that has run on a machine each block says so.
 
 ## What's in here
 

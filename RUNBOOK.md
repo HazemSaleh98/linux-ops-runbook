@@ -1,18 +1,22 @@
 # Runbook: Ubuntu administration on opslab-01
 
 Fifteen tasks, in the order I run them on a host I have just been handed. Each
-one has the command, the output this host printed, and what I check when that
-output looks wrong.
+one has the command, a block for the output this host printed, and what I check
+when that output looks wrong.
 
 - **Host:** Ubuntu 24.04 LTS, VirtualBox guest, 2 vCPU, 4 GB RAM or more, hostname `opslab-01`
 - **Baseline:** `sudo ./bootstrap.sh` from this repo
 - **Output:** captured by `bash capture.sh`; the blocks between `BEGIN` and `END`
   are written by `tools/fill_runbook.py` from `capture/`
-- **Captured:** the date in the first line of the block below
+**Host as captured**
 
+<!-- BEGIN:00 -->
 ```text
-$ date -Is; hostnamectl --static; lsb_release -ds
+Awaiting capture from opslab-01: run `bash capture.sh`.
+
+What it will show: the date, kernel, release, CPU count, memory and uptime of the host that produced this file.
 ```
+<!-- END:00 -->
 
 Everything here is synthetic: a lab service, a lab host, no real data. Nothing
 in this file comes from an employer's systems.

@@ -29,6 +29,16 @@ cap() {
          "$(wc -l < "$OUT/$number-$name.txt")"
 }
 
+t00() {
+  date -Is
+  hostnamectl --static
+  lsb_release -ds
+  uname -r
+  nproc
+  free -h | head -n 2
+  uptime
+}
+
 t01() {
   id opslab
   getent passwd | awk -F: '$3 >= 1000 { print }'
@@ -136,7 +146,8 @@ t15() {
   cat /etc/apt/apt.conf.d/20auto-upgrades
 }
 
-echo "== capturing fifteen tasks from $(hostnamectl --static 2>/dev/null || hostname)"
+echo "== capturing host identity and fifteen tasks from $(hostnamectl --static 2>/dev/null || hostname)"
+cap 00 host         "host identity"                    t00
 cap 01 users        "users, groups and sudo"            t01
 cap 02 permissions  "permissions and ownership"         t02
 cap 03 ssh          "ssh keys and sshd config"          t03
